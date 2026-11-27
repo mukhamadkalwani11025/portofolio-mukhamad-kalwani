@@ -5,7 +5,7 @@ export default function ProjectCard({ project }: { project: Project }) {
   const { title, summary, tags, image, demo, github } = project;
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-card transition duration-300 hover:-translate-y-1 hover:shadow-lg">
       {/* Gambar 16:9 */}
       <div className="relative aspect-video overflow-hidden bg-surface">
         {image ? (
@@ -22,7 +22,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           </div>
         )}
         {demo && (
-          <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-accent shadow-sm">
+          <span className="absolute left-3 top-3 rounded-full bg-card/90 px-3 py-1 text-xs font-semibold text-accent shadow-sm">
             Demo tersedia
           </span>
         )}
@@ -50,7 +50,7 @@ export default function ProjectCard({ project }: { project: Project }) {
               href={demo}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-accent-dark"
+              className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-on-accent transition hover:bg-accent-dark"
             >
               Lihat Demo
             </a>

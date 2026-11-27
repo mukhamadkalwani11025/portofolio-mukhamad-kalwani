@@ -3,7 +3,7 @@ import { skillGroups, softSkills } from "@/data/skills";
 
 export default function Skills() {
   return (
-    <section id="skill" className="scroll-mt-24 bg-white py-24">
+    <section id="skill" className="scroll-mt-24 bg-bg py-24">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Skill"
@@ -15,7 +15,7 @@ export default function Skills() {
           {skillGroups.map((group) => (
             <div
               key={group.title}
-              className="rounded-2xl border border-line bg-white p-6"
+              className="rounded-2xl border border-line bg-bg p-6"
             >
               <h3 className="text-lg font-bold">{group.title}</h3>
               <ul className="mt-4 flex flex-wrap gap-2">
@@ -38,7 +38,7 @@ export default function Skills() {
             {softSkills.map((item) => (
               <li
                 key={item}
-                className="rounded-md bg-white px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                className="rounded-md bg-bg px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
               >
                 {item}
               </li>

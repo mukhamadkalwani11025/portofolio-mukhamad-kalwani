@@ -35,7 +35,7 @@ export default function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1.3fr_1fr]">
         {/* Kolom kiri: teks */}
         <div>
-          <span className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-3 py-1.5 text-sm font-medium text-muted">
+          <span className="inline-flex items-center gap-2 rounded-full border border-line bg-card px-3 py-1.5 text-sm font-medium text-muted">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
@@ -59,7 +59,7 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="#proyek"
-              className="rounded-lg bg-accent px-6 py-3 font-semibold text-white transition hover:bg-accent-dark"
+              className="rounded-lg bg-accent px-6 py-3 font-semibold text-on-accent transition hover:bg-accent-dark"
             >
               Lihat Proyek
             </a>
@@ -84,7 +84,7 @@ export default function Hero() {
         </div>
 
         {/* Kolom kanan: kartu sekilas */}
-        <aside className="rounded-2xl border border-line bg-white p-6 shadow-sm">
+        <aside className="rounded-2xl border border-line bg-card p-6 shadow-sm">
           <p className="text-xs font-semibold uppercase tracking-widest text-muted">
             Sekilas
           </p>

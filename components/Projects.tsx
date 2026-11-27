@@ -4,7 +4,7 @@ import SectionHeading from "./SectionHeading";
 
 export default function Projects() {
   return (
-    <section id="proyek" className="scroll-mt-24 bg-white py-24">
+    <section id="proyek" className="scroll-mt-24 bg-bg py-24">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Proyek"

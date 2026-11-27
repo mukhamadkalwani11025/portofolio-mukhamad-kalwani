@@ -12,7 +12,7 @@ export default function About() {
             aria-hidden="true"
             className="absolute -bottom-3 -right-3 h-full w-full rounded-3xl bg-accent-soft"
           />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-line bg-white shadow-sm">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-line bg-card shadow-sm">
             <Image
               src="/images/profile.jpg"
               alt={`Foto ${profile.name}`}

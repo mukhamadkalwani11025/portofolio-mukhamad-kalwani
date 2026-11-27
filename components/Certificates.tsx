@@ -15,7 +15,7 @@ export default function Certificates() {
           {certificates.map((cert) => (
             <article
               key={cert.title}
-              className="flex flex-col overflow-hidden rounded-2xl border border-line bg-white"
+              className="flex flex-col overflow-hidden rounded-2xl border border-line bg-card"
             >
               {cert.image && (
                 <div className="relative aspect-[4/3] bg-surface">

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import ThemeToggle from "./ThemeToggle";
 
 const links = [
   { href: "#beranda", label: "Beranda" },
@@ -33,7 +34,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-white/80 backdrop-blur">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-bg/80 backdrop-blur">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a href="#beranda" className="text-lg font-bold tracking-tight">
           Kalwani<span className="text-accent">.</span>
@@ -60,6 +61,7 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-3">
+          <ThemeToggle />
           <a
             href="/cv/CV_Mukhamad_Kalwani.pdf"
             download
@@ -80,7 +82,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul className="border-t border-line bg-white px-6 py-3 md:hidden">
+        <ul className="border-t border-line bg-bg px-6 py-3 md:hidden">
           {links.map((l) => (
             <li key={l.href}>
               <a
@@ -96,7 +98,7 @@ export default function Navbar() {
             <a
               href="/cv/CV_Mukhamad_Kalwani.pdf"
               download
-              className="mt-2 block rounded-lg bg-accent px-3 py-3 text-center font-semibold text-white"
+              className="mt-2 block rounded-lg bg-accent px-3 py-3 text-center font-semibold text-on-accent"
             >
               Unduh CV
             </a>
