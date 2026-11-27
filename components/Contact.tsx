@@ -11,7 +11,7 @@ export default function Contact() {
           <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
             Mari terhubung
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-lg text-white/85">
+          <p className="mx-auto mt-4 max-w-xl text-lg text-white">
             Saya terbuka untuk magang sebagai web developer atau staff IT.
             Silakan hubungi saya lewat email atau LinkedIn.
           </p>
@@ -41,7 +41,7 @@ export default function Contact() {
             </a>
           </div>
 
-          <p className="mt-6 text-sm text-white/70">{profile.email}</p>
+          <p className="mt-6 text-sm text-white/90">{profile.email}</p>
         </div>
       </div>
     </section>
