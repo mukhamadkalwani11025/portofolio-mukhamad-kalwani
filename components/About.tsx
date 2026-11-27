@@ -68,7 +68,7 @@ export default function About() {
               href={profile.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-lg border border-line bg-white px-4 py-2 text-sm font-semibold transition hover:border-accent hover:text-accent"
+              className="rounded-lg border border-line bg-bg px-4 py-2 text-sm font-semibold transition hover:border-accent hover:text-accent"
             >
               GitHub
             </a>
@@ -76,13 +76,13 @@ export default function About() {
               href={profile.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-lg border border-line bg-white px-4 py-2 text-sm font-semibold transition hover:border-accent hover:text-accent"
+              className="rounded-lg border border-line bg-bg px-4 py-2 text-sm font-semibold transition hover:border-accent hover:text-accent"
             >
               LinkedIn
             </a>
             <a
               href={`mailto:${profile.email}`}
-              className="rounded-lg border border-line bg-white px-4 py-2 text-sm font-semibold transition hover:border-accent hover:text-accent"
+              className="rounded-lg border border-line bg-bg px-4 py-2 text-sm font-semibold transition hover:border-accent hover:text-accent"
             >
               Email
             </a>
