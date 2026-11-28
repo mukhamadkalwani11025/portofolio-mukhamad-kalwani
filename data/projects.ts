@@ -22,7 +22,7 @@ export const projects: Project[] = [
     summary:
       "Aplikasi monitoring billboard untuk mengelola data, jadwal, dan laporan perawatan, dikembangkan saat magang di CV Mulyatama Abadi.",
     tags: ["Laravel", "PHP", "Boostrap", "MySQL"],
-    // image: "/images/projects/billboard.png",
+    image: "/images/projects/billboard.png",
     github: "https://github.com/mukhamadkalwani11025/maintenance_billboard",
   },
   {
@@ -30,7 +30,7 @@ export const projects: Project[] = [
     summary:
       "Aplikasi manajemen pekerjaan untuk mengelola workspace, project, dan task lengkap dengan prioritas, deadline, komentar, dan notifikasi.",
     tags: ["Laravel", "PHP", "Tailwind CSS", "MySQL"],
-    // image: "/images/projects/taskflow.png",
+    image: "/images/projects/taskflow.png",
     github: "https://github.com/mukhamadkalwani11025/taskflow",
   },
   {
@@ -38,7 +38,7 @@ export const projects: Project[] = [
     summary:
       "Sistem pendukung keputusan dengan metode SAW yang merekomendasikan pupuk berdasarkan umur tanaman dan jenis tanah (proyek skripsi).",
     tags: ["Laravel", "PHP", "Boostrap", "MySQL"],
-    // image: "/images/projects/spk-pupuk.png",
+    image: "/images/projects/spk-pupuk.png",
     github: "https://github.com/mukhamadkalwani11025/spk-pupuk",
   },
 ];

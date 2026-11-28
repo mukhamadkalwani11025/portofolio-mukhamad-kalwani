@@ -29,10 +29,10 @@ export default function About() {
 
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted">
             <p>
-              Lulusan S1 Teknik Informatika Universitas Muhammadiyah Cirebon
-              yang berfokus pada web development. Saya terbiasa membangun
-              aplikasi web dengan PHP, Laravel, dan MySQL, dan memakai Next.js
-              untuk proyek terbaru saya.
+             Lulusan S1 Teknik Informatika (2026) dengan fokus pada web development, mencakup pengembangan 
+            frontend  dan  backend  serta  pengelolaan  basis  data.  Terbiasa  bekerja  dengan  JavaScript, PHP, dan 
+            framework  modern,  serta  aktif  mendalami  kecerdasan  buatan.  Memiliki  rasa  ingin  tahu  yang  tinggi 
+            terhadap perkembangan teknologi dan mencari posisi Junior Web Developer / Staff IT.
             </p>
             <p>
               Pengalaman magang sebagai tim programmer melatih saya menganalisis

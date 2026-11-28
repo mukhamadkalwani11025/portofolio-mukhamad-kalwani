@@ -14,13 +14,13 @@ export const certificates: Certificate[] = [
     date: "20 April 2026",
     type: "Sertifikasi kompetensi",
     note: "Pemrogram Web Junior, berlaku 3 tahun",
-    // image: "/images/certificates/bnsp.jpg",
+    image: "/images/certificates/bnsp.png",
   },
   {
     title: "STEM Robotic Education Workshop 4.0",
     issuer: "Edurobotika",
     date: "29 – 31 Juli 2024",
     type: "Workshop",
-    // image: "/images/certificates/robotik.jpg",
+    image: "/images/certificates/robotik.png",
   },
 ];
