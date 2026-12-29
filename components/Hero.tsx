@@ -1,13 +1,4 @@
-const tech = [
-  "PHP",
-  "Laravel",
-  "JavaScript",
-  "Next.js",
-  "Tailwind CSS",
-  "MySQL",
-  "PostgreSQL",
-];
-
+import TechMarquee from "./TechMarquee";
 const highlights = [
   {
     value: "4",
@@ -70,17 +61,6 @@ export default function Hero() {
               Hubungi Saya
             </a>
           </div>
-
-          <ul className="mt-8 flex flex-wrap gap-2">
-            {tech.map((t) => (
-              <li
-                key={t}
-                className="rounded-md bg-surface px-3 py-1 text-sm font-medium text-muted"
-              >
-                {t}
-              </li>
-            ))}
-          </ul>
         </div>
 
         {/* Kolom kanan: kartu sekilas */}
@@ -103,6 +83,7 @@ export default function Hero() {
           </ul>
         </aside>
       </div>
+       <TechMarquee />
     </section>
   );
 }
