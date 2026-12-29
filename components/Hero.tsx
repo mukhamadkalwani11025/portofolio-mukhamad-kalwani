@@ -2,6 +2,7 @@ import Image from "next/image";
 import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { profile } from "@/data/profile";
 import TechMarquee from "./TechMarquee";
+import Typewriter from "./Typewriter";
 
 const highlights = [
   {
@@ -60,7 +61,7 @@ export default function Hero() {
             Terbuka untuk magang
           </span>
 
-          {/* Avatar kecil + sapaan */}
+          {/* Avatar kecil + sapaan yang diketik */}
           <div
             className="animate-fade-up mt-6 flex items-center gap-4 motion-reduce:animate-none"
             style={delay(80)}
@@ -75,25 +76,26 @@ export default function Hero() {
                 className="object-cover object-top"
               />
             </div>
-            <p className="text-lg text-muted">Halo, saya</p>
+            <p className="text-lg text-muted">
+              <Typewriter text="Halo, saya" speed={50} delay={250} />
+            </p>
           </div>
 
-          <h1
-            className="animate-fade-up mt-4 text-4xl font-bold tracking-tight motion-reduce:animate-none sm:text-5xl lg:text-6xl"
-            style={delay(160)}
-          >
-            Mukhamad Kalwani
+          {/* Nama yang diketik setelah sapaan selesai */}
+          <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+            <Typewriter text={profile.name} speed={55} delay={800} keepCaret />
           </h1>
+
           <p
             className="animate-fade-up mt-3 text-xl font-semibold text-accent motion-reduce:animate-none"
-            style={delay(240)}
+            style={delay(900)}
           >
             Web Developer
           </p>
 
           <p
             className="animate-fade-up mt-5 max-w-xl text-lg leading-relaxed text-muted motion-reduce:animate-none"
-            style={delay(320)}
+            style={delay(1000)}
           >
             Fresh graduate Teknik Informatika yang membangun aplikasi web dari
             rancangan database hingga rilis.
@@ -101,7 +103,7 @@ export default function Hero() {
 
           <div
             className="animate-fade-up mt-8 flex flex-wrap gap-3 motion-reduce:animate-none"
-            style={delay(400)}
+            style={delay(1100)}
           >
             <a
               href="#proyek"
@@ -120,7 +122,7 @@ export default function Hero() {
           {/* Ikon sosial */}
           <ul
             className="animate-fade-up mt-6 flex gap-3 motion-reduce:animate-none"
-            style={delay(480)}
+            style={delay(1200)}
           >
             {socials.map(({ label, href, icon: Icon, external }) => (
               <li key={label}>
@@ -143,7 +145,7 @@ export default function Hero() {
         {/* Kolom kanan: kartu sekilas */}
         <aside
           className="animate-fade-up rounded-2xl border border-line bg-card p-6 shadow-sm motion-reduce:animate-none"
-          style={delay(240)}
+          style={delay(600)}
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-muted">
             Sekilas

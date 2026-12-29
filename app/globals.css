@@ -31,6 +31,13 @@
       transform: translateY(0);
     }
   }
+    --animate-caret: caret 1s steps(1) infinite;
+
+  @keyframes caret {
+    50% {
+      opacity: 0;
+    }
+  }
 }
 
 .dark {
