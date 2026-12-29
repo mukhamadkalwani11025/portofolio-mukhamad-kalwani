@@ -1,4 +1,8 @@
+import Image from "next/image";
+import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { profile } from "@/data/profile";
 import TechMarquee from "./TechMarquee";
+
 const highlights = [
   {
     value: "4",
@@ -17,6 +21,25 @@ const highlights = [
   },
 ];
 
+const socials = [
+  { label: "GitHub", href: profile.github, icon: FaGithub, external: true },
+  {
+    label: "LinkedIn",
+    href: profile.linkedin,
+    icon: FaLinkedinIn,
+    external: true,
+  },
+  {
+    label: "Email",
+    href: `mailto:${profile.email}`,
+    icon: FaEnvelope,
+    external: false,
+  },
+];
+
+// Jeda tiap elemen agar muncul berurutan
+const delay = (ms: number) => ({ animationDelay: `${ms}ms` });
+
 export default function Hero() {
   return (
     <section
@@ -26,28 +49,60 @@ export default function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1.3fr_1fr]">
         {/* Kolom kiri: teks */}
         <div>
-          <span className="inline-flex items-center gap-2 rounded-full border border-line bg-card px-3 py-1.5 text-sm font-medium text-muted">
+          <span
+            className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-line bg-card px-3 py-1.5 text-sm font-medium text-muted motion-reduce:animate-none"
+            style={delay(0)}
+          >
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60 motion-reduce:animate-none" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
             </span>
             Terbuka untuk magang
           </span>
 
-          <p className="mt-6 text-lg text-muted">Halo, saya</p>
-          <h1 className="mt-1 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+          {/* Avatar kecil + sapaan */}
+          <div
+            className="animate-fade-up mt-6 flex items-center gap-4 motion-reduce:animate-none"
+            style={delay(80)}
+          >
+            <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border-2 border-accent bg-surface sm:h-20 sm:w-20">
+              <Image
+                src="/images/profile.jpg"
+                alt={`Foto ${profile.name}`}
+                fill
+                priority
+                sizes="80px"
+                className="object-cover object-top"
+              />
+            </div>
+            <p className="text-lg text-muted">Halo, saya</p>
+          </div>
+
+          <h1
+            className="animate-fade-up mt-4 text-4xl font-bold tracking-tight motion-reduce:animate-none sm:text-5xl lg:text-6xl"
+            style={delay(160)}
+          >
             Mukhamad Kalwani
           </h1>
-          <p className="mt-3 text-xl font-semibold text-accent">
+          <p
+            className="animate-fade-up mt-3 text-xl font-semibold text-accent motion-reduce:animate-none"
+            style={delay(240)}
+          >
             Web Developer
           </p>
 
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
+          <p
+            className="animate-fade-up mt-5 max-w-xl text-lg leading-relaxed text-muted motion-reduce:animate-none"
+            style={delay(320)}
+          >
             Fresh graduate Teknik Informatika yang membangun aplikasi web dari
             rancangan database hingga rilis.
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div
+            className="animate-fade-up mt-8 flex flex-wrap gap-3 motion-reduce:animate-none"
+            style={delay(400)}
+          >
             <a
               href="#proyek"
               className="rounded-lg bg-accent px-6 py-3 font-semibold text-on-accent transition hover:bg-accent-dark"
@@ -61,10 +116,35 @@ export default function Hero() {
               Hubungi Saya
             </a>
           </div>
+
+          {/* Ikon sosial */}
+          <ul
+            className="animate-fade-up mt-6 flex gap-3 motion-reduce:animate-none"
+            style={delay(480)}
+          >
+            {socials.map(({ label, href, icon: Icon, external }) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  aria-label={label}
+                  title={label}
+                  {...(external
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
+                  className="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-card text-muted transition hover:border-accent hover:text-accent"
+                >
+                  <Icon className="h-5 w-5" aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Kolom kanan: kartu sekilas */}
-        <aside className="rounded-2xl border border-line bg-card p-6 shadow-sm">
+        <aside
+          className="animate-fade-up rounded-2xl border border-line bg-card p-6 shadow-sm motion-reduce:animate-none"
+          style={delay(240)}
+        >
           <p className="text-xs font-semibold uppercase tracking-widest text-muted">
             Sekilas
           </p>
@@ -83,7 +163,8 @@ export default function Hero() {
           </ul>
         </aside>
       </div>
-       <TechMarquee />
+
+      <TechMarquee />
     </section>
   );
 }
